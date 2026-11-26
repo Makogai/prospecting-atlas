@@ -1,6 +1,6 @@
 Prospecting! Build Guide
 Credits: Autumn (@spxxd), bosnia123123 (@CzystyWegiel), Finnlay (@finnlaey), Martika14 (@Martika14), PPatel (@301manmeet), em_miaou (@emmaalu), softlyhollowed (@kamipaci)
-Game update: Desert
+Game update: Pharaoh's Tomb
 Warning: this guide is subject to change without warning. If you’re using a particular build, consider making a screenshot of it for your reference.
 Please use these guides as a starting point. Don’t be afraid to experiment! Your playstyle is unique to you, so what works for someone else might not be ideal for you.
 The game stage classifications are meant as a rough guide. Feel free to adapt whichever build suits your fancy, even if you don’t consider yourself to be in that game stage.
@@ -16,131 +16,9 @@ Bonus Builds: these builds are not really part of the game progression, but you 
 A note about the torturer Dredge Master: the Dredge Master’s Ring blueprint can theoretically be obtained by players of almost any level, and the materials to craft it can be found without access to the Swamp. The build guides nevertheless only list it for stage III and up. If you have a DMR, feel free to substitute it for an Umbrite Ring, Vortex Ring, Ring of Thorns, or Mythril Ring.
 You might hear about “Sandshaking technique”, as in, “use sandshaking technique for maximum efficiency”. This is a playstyle that tries to minimize the amount of time you spend switching between digging and shaking. It involves arcane magic standing very near the shore and timing your clicking with non-human precision.
 You might also hear about “sandshaking tech”. Despite appearances, this is not some miraculous artifact you can equip or buy (unfortunately for those of us who possess neither arcane magic nor non-human precision): it’s just a mistake from people who don’t know that “tech” is short for “technology”, not for “technique”.  
-Event Builds (Temporary)
-
-
-Do you need a build to collect ores with event modifiers? Look no further!
-Currently in this category:
-* Spooky Exotic/Mythic Farming
-Spooky Exotic/Mythic Farming
-Optimized Spooky modifier farming build; †limited equipment
-* Best location is Infernal Heart; fallback (if Hallows’ Eve occurs while the Heart is closed) is Frozen Peak. Possibly needless to say, but ⚠ not suitable for Fungal Marsh.
-* This build is not optimal for getting Ghostly.
-* ✥This build is most useful with a combination of Meteor Core and Singularity Runes. This slows down your status timer enough that you only need 1 of each potion/consumable, and 8 XP cookies. Use as many boosts (totems/potions/relics) as possible. See full list on the next page.
-* 🍪 XP Cookies are a vital part of this build. Use your Candy to buy more cookies. (Fallback: use the Candy Cane shovel† to trigger the effect.) 
-* Target Modifier Boost is 3500 with 🍪XP Cookie (2500 without).
-* ✻Use Mutated for the marked ore. If it takes more than two digs to fill your pan, change another ore or two to Mutated as well.
-* All equipment should be as close as possible to Prismatic, 6-star, and 100%.
-Museum
-	Modifier: Cosmic CA; fallbacks: Perfect LCW, Voidtorn LC, Mutated LDM
-	Slot 1
-	Slot 2
-	Slot 3
-	Exotic
-	M Adamantine✻ 40
-	
-
-	
-
-	Mythic
-	LCDA Prismara 20
-	C Vortessence 20
-	
-
-	Legendary
-	M pick 2: Peppermint Prism 20 | Uranium | Radium 60
-	C Catseye 20 | Firefly Stone 60 | Luminum 40 | Nautilus Shell 50
-	Epic
-	C Ammonite Fossil 50 | Golden Pearl 20
-	A Mercury 80 
-	P Moonstone 50 | Opal 20 | Selenite 30
-	Rare
-	A Meteoric Iron 40
-	A Ruby 20
-	 P Silver Clamshell 20
-	Uncommon
-	C Coral 10
-	C Nickel 40 
-	C Topaz 20
-	Common
-	C Pyrite 60
-	C Seashell 20
-	P Pearl 20 | Silver 40
-	Equipment
-	Name
-	Notes
-	 Charm  
-	Dullahan's Curse†
-	fallback: Starlight Wings
-	 Neck  
-	Meteor Core✥
-	fallback: Waverider† or Guardian Pendant
-	 Rings  
-	1× Ring of Champions 
-	fallback: Ring of Thorns 
-	1× Dredge Master’s Ring 
-	fallback: Umbrite Ring 
-	1× Ring of the Stars 
-	fallback: Accretion Disk 
-	5×/3× Vortex Ring 
-	
-
-	Runes  
-	Singularity I✥, Singularity II✥, Critical I, Critical II, Summit Seeker
-	 Pan  
-	Pharaoh's
-	enchant: Irregular; trinket: Duplicator 
-	 Shovel  
-	Pharaoh's
-	enchant: Overdrive (Mastered if autopanning) 
-	Key
-	X OreName 23
-	X = boost type (see below), 23 = minimum weight for maximum boost
-	Ore1 | Ore2
-	Choose one of the ores listed
-	L = Luck         C = Capacity         W = Size boost (weight)         D = Dig amount*        S = Dig speed
-$ = Sell boost        K = Walk speed        M = Modifier boost        A = Shake amount*        P = Shake speed
-* “amount” is sometimes called “strength”
-	zexy_24 (@tedtheidot)
-✥Boosts
-Required: Luck, Strength, and Luminant totems; money and shard Potions; Infernal Idol/Snow Globe; Meteor Fragment; Solar Magnifier; 🍪XP Cookies 
-Recommended: Friendship totem, Concentrated Chaos, Luck Booster, Traveling Merchant Potions, Ghost Gummy, Candy Corn 
-
-
-* 1 Luck Totem
-* 1 Strength Totem
-* 1 Luminant Totem
-* 1 Friendship Totem
-* Friend Luck: +50%
-* 1 Meteor Shower
-* 1 Modifier Surge
-* 1 Infernal Idol (Volcanic Eruption) OR 1 Snow Globe (Blizzard)
-* 2 Solar Magnifier
-* 1 Basic Capacity Potion
-* 1 Basic Strength Potion
-* 1 Blitz Potion
-* 1 Instability Potion
-* 1 Quake Potion
-* 1 Cosmic Potion
-* 1 Stardust Shake Potion
-* 1 Frozen Luck Potion
-* 1 Frozen Speed Potion
-* 1 Cryonic Brew Potion
-* 1 Traveler's Mix Potion
-* 1 Water of Life Potion
-* 1 Volcanic Luck Potion
-* 1 Volcanic Strength Potion
-* 1 Witches Brew
-* 1 Ambrosia Potion
-* 1 Candy Corn
-* 1 Ghost Gummy
-* 1 Luck Booster
-* 8 🍪XP Cookie
-
-
 Stage V. Builds - Desert
 Highest location is Sunscorched Desert
-At this game stage, all equipment is assumed to be six-star and at least 95% quality. All equipment should have the Prismatic mutation.
+At this game stage, all equipment is assumed to be six-star and at least 95% quality. Unless noted otherwise, all equipment should have the Prismatic mutation.
 Five rune slots are assumed, period. (Really. If you can't manage five rune slots, you definitely can't manage 1-in-100-billion-odds ores.)
 You must have a Ring of Champions ("RoC"), a Ring of the Stars ("RoS"), and a Dredge Master’s Ring ("DMR"). If you don’t have these items yet, you might have better success sticking with Stage IV. (both in terms of builds and in terms of the locations you pan at) until you do.
 
@@ -151,6 +29,7 @@ Builds in this stage:
 * Size Boost V.
 * Items Farming V.
 * Sell Boost V.
+* Tomb Raider
 
 
 Luck Efficiency V.
@@ -185,7 +64,7 @@ Museum
 	Epic
 	L Emerald 20
 	A Mercury 80
-	P Moonstone 50 | Opal 20 | Selenite 30
+	P Blue Faience 30 | Moonstone 50 | Opal 20 | Selenite 30
 	Rare
 	L Peridot 20
 	A Ruby 20
@@ -443,7 +322,7 @@ Museum
 	C pick 3: Catseye 20 | Firefly Stone 60 | Luminum 40 | Nautilus Shell 50
 	Epic
 	C Ammonite Fossil 50 | Golden Pearl 20
-	P pick 2:  Moonstone 50 | Opal 20 | Selenite 30
+	P pick 2:  Blue Faience 30 | Moonstone 50 | Opal 20 | Selenite 30
 	Rare
 	A Meteoric Iron 40
 	A Ruby 20
@@ -526,10 +405,10 @@ Museum
 	Legendary
 	A Rose Gold 40
 	P Specterite 10
-	 D Depleted Shard 40
+	 D Canopic Gold 80 | Depleted Shard 40
 	Epic
 	A Mercury 80
-	P pick 2:  Moonstone 50 | Opal 20 | Selenite 30
+	P pick 2:  Blue Faience 30 | Moonstone 50 | Opal 20 | Selenite 30
 	Rare
 	A Ruby 20
 	A Meteoric Iron 40
@@ -665,6 +544,312 @@ Museum
 $ = Sell boost        K = Walk speed        M = Modifier boost        A = Shake amount*        P = Shake speed
 * “amount” is sometimes called “strength”
 	Turbo (@TurboCharmander)
+Pharaoh's Tomb Builds
+The builds in this section attempt to maximize the ores you can get from the Pharaoh's Tomb. The limiting factor is that each of the three veins (digsites) allows a maximum of six pans to be filled. This means that high capacity is very important, while efficiency is less so.
+The builds assume all equipment is 6-star and as close as possible to 100%. Check the build notes for whether equipment should be Sunforged vs. Prismatic.
+The builds assume you will use all the boosts you can. Some of them list the recommended potions/relics on a second page, but you should make a practice of chugging potions before tomb runs regardless of what the build says.
+Probably needless to say, but these builds are ⚠ not suitable for Fungal Marsh.
+Builds in this section:
+   * Luck + Capacity
+   * Hybrid (luck/size/modifier)
+   * Advanced (requires tomb finds)
+Tomb Raider - Luck and Capacity
+Luck and Capacity for getting the most out of the tomb veins; †Requires limited equipment
+   * All equipment should be Sunforged mutation if possible; fallback is Prismatic. 
+   * If you need Prismatic for other builds, make duplicates (for anything other than Dullahan's Curse, of course) and apply your Scarab Catalysts to the new copies.
+   * Make sure to "charge" your Nomad’s Compass (pan 5× in 6 areas) before starting your tomb run.
+   * Right before starting the tomb run, use all the potions/luck boosters/other consumables that you can. (You only need one of each.) When you find a vein, use an 🍪XP Cookie.
+Museum
+	Modifier: Perfect LCW; fallback: Voidtorn LC
+	Slot 1
+	Slot 2
+	Slot 3
+	Exotic
+	LC Voidstone 20
+	
+
+	
+
+	Mythic
+	+L-W Flarebloom 20
+	C Vortessence 20
+	
+
+	Legendary
+	C pick 3: Catseye 20 | Firefly Stone 60 | Luminum 40 | Nautilus Shell 50
+	Epic
+	C Ammonite Fossil 50
+	C Golden Pearl 20
+	L Emerald 20 | Scarab Amber 40
+	Rare
+	L Peridot 20
+	C Natron Salt 40
+	W Candy Cane 40
+	Uncommon
+	C Coral 10
+	C Nickel 40
+	C Topaz 20
+	Common
+	C Pyrite 60
+	C Seashell 20
+	W Copper 60 | Obsidian 30
+	Equipment
+	Name
+	Notes
+	 Charm  
+	Dullahan's Curse†
+	fallback/daytime alternate: Lunar Mask
+	 Neck  
+	Guardian Pendant
+	
+
+	 Rings  
+	1× Ring of Champions
+	
+
+	1× Ring of the Stars
+	
+
+	1× Dredge Master's Ring
+	
+
+	5×/3× Vortex Ring
+	
+
+	Runes  
+	Purity, Sunblessed/Abyssal, Mountain Climber, Summit Seeker, Veteran
+	 Pan  
+	Pharaoh's
+	enchant: Mystical, trinket: Nomad’s Compass (fallback: Senet Die or Mass Reactor)
+	 Shovel  
+	Pharaoh's
+	enchant: Mythical (Mastered if autopanning)
+	Key
+	X OreName 23
+	X = boost type (see below), 23 = minimum weight for maximum boost
+	Item1 | Item2
+	Choose one of the items listed
+	#×/#× Ring
+	First # is for 8 ring slots, second # is for 6 ring slots
+	L = Luck         C = Capacity         W = Size boost (weight)         D = Dig amount*        S = Dig speed
+$ = Sell boost        K = Walk speed        M = Modifier boost        A = Shake amount*        P = Shake speed
+* “amount” is sometimes called “strength”
+	PPatel772 (@301manmeet), elCoastal (@__coastal)
+Tomb Raider - Hybrid
+High average rerolls; adapted for comfortable museum-weight ores and with enough modifier boost for equipment crafting and Entombed ores; †optional limited equipment
+   * Potions, Solar Magnifiers, and other boosts are an important component of this build, since the number of times you can pan in each vein is strictly limited. See full list on next page.
+   * Make sure to "charge" your Nomad’s Compass (pan 5× in 6 areas) before starting your tomb run.
+   * ✥If you are doing several tomb runs in a row, use Singularity I & II Runes and Meteor Core (instead of Guardian Pendant) to reduce your status timer speed, so your boosts can last you through multiple runs.
+   * Target Size Boost is 1500+. Target Modifier Boost is 1750+.
+Museum
+	Modifier: Perfect LCW; fallbacks: Mutated LDM, Voidtorn LC
+	Slot 1
+	Slot 2
+	Slot 3
+	Exotic
+	L Key of Life 40
+	
+
+	
+
+	Mythic
+	L pick 2: Chrysoberyl | Inferlume | Pink Diamond 20 
+	
+
+	Legendary
+	M pick 2: Peppermint Prism 20 | Uranium | Radium 60
+	C Catseye 20 | Firefly Stone 60 | Luminum 40 | Nautilus Shell 50
+	Epic
+	W Ashvein 20 | Bone 50
+	W+ Osmium 80
+	L Emerald 20 | Scarab Amber 40
+	Rare
+	M Diopside 20
+	 M Jade 40
+	M Onyx 30
+	Uncommon
+	C Coral 10
+	C Nickel 40
+	C Topaz 20
+	Common
+	W Copper 60
+	W Obsidian 30
+	C Pyrite 60 |  Seashell 20
+	Equipment
+	Name
+	Notes
+	 Charm  
+	Lunar Mask
+	fallback: Dullahan's Curse†
+	 Neck  
+	Guardian Pendant
+	fallbacks: Venomshank, Meteor Core✥
+	 Rings  
+	1× Ring of Champions
+	(required)
+	1× Ring of the Stars
+	(required)
+	1× Dredge Master's Ring
+	fallback: Vortex Ring
+	1× Ring of Ra
+	fallback: 5×/3× Sun's Gift 
+fallback for the fallback: 3×/2× Umbrite Ring and 2×/1× Ring of Thorns
+	1× Scarab Signet
+	3×/1× Sun's Gift
+	Runes  
+	Mountain Climber✥, Summit Seeker✥, Abyssal, Veteran, Bunny
+	 Pan  
+	Pharaoh's
+	enchant: Mystical, trinket: Nomad’s Compass (fallback: Beach Umbrella† or Mass Reactor)
+	 Shovel  
+	Pharaoh's
+	enchant: Mastered; fallbacks: Overdrive, Mythical
+	Key
+	X OreName 23
+	X = boost type (see below), 23 = minimum weight for maximum boost
+	Item1 | Item2
+	Choose one of the items listed
+	#×/#× Ring
+	First # is for 8 ring slots, second # is for 6 ring slots
+	L = Luck         C = Capacity         W = Size boost (weight)         D = Dig amount*        S = Dig speed
+$ = Sell boost        K = Walk speed        M = Modifier boost        A = Shake amount*        P = Shake speed
+* “amount” is sometimes called “strength”
+	Dragonmarster456 (@dusk_tds_), l1mt1m (@l1mt1m)
+________________
+
+
+Boosts
+Required: Solar Magnifier
+Recommended: Meteor Fragment, Luck Booster, Instability Potion, Candy Corn
+All buffs: (you can use potions/buffs not listed here, but these are the important ones.)
+   * Friend Luck
+   * Meteor Shower
+   * Modifier Surge
+   * Solar Magnifier
+   * Easter Sluice buff or Empowering upgrade on Starblossom or Pharaoh's sluices
+   * Basic Capacity potion
+   * Instability potion
+   * Cosmic potion
+   * Stardust Shake potion
+   * Frozen Luck potion
+   * Cryonic Brew potion
+   * Traveler's Mix potion
+   * Water of Life potion
+   * Witches Brew potion
+   * Ambrosia potion
+   * Candy Corn
+   * Gingerbread Cookies
+   * Luck Boosters
+   * 🍪XP Cookies
+Tomb Raider - Advanced
+High luck, capacity, mod boost, and size boost; ▲requires Pharaoh's Tomb equipment and ores; †optional limited equipment
+   * Potions, Solar Magnifiers, and other boosts are an important component of this build, since the number of times you can pan in each vein is strictly limited. See full list on next page.
+   * ✥If you are doing several tomb runs in a row, use Singularity I & II Runes and Meteor Core (instead of Guardian Pendant) to reduce your status timer speed, so your boosts can last you through multiple runs.
+   * Sun's Gift mutation should be Sunforged if possible; fallback is Prismatic. (Make duplicate rings if you need more size boost for other builds.) All other equipment should be Prismatic.
+   * Make sure to "charge" your Nomad’s Compass (pan 5× in 6 areas) before starting your tomb run.
+   * Target Size Boost is 1700+. Target Modifier Boost is 1900+.
+Museum
+	Modifier: Perfect LCW; fallbacks: Mutated LDM, Voidtorn LC, except☨ Treasured 2L
+	Slot 1
+	Slot 2
+	Slot 3
+	Exotic
+	LCDASPWM$ Feather of Ma'at ▲☨ 4
+	
+
+	
+
+	Mythic
+	L pick 2: Chrysoberyl | Inferlume | Pink Diamond 20 
+	
+
+	Legendary
+	M pick 2: Peppermint Prism 20 | Uranium | Radium 60
+	L Diamond 20
+	Epic
+	L Emerald 20
+	W+ Osmium 80
+	L Scarab Amber ▲ 40
+	Rare
+	M pick 2: Diopside 20 | Jade 40 | Onyx 30
+	C Natron Salt ▲ 40
+	Uncommon
+	C Coral 10
+	C Nickel 40
+	C Topaz 20
+	Common
+	W Copper 60
+	W Obsidian 30
+	C Pyrite 60 | Seashell 20
+	Equipment
+	Name
+	Notes
+	 Charm  
+	Lunar Mask
+	fallback: Dullahan's Curse†
+	 Neck  
+	Guardian Pendant
+	fallbacks: Venomshank, Meteor Core✥
+	 Rings  
+	1× Ring of Champions
+	
+
+	1× Ring of the Stars
+	
+
+	1× Dredge Master's Ring
+	
+
+	1× Ring of Ra ▲
+	fallback: Sun's Gift
+	1× Scarab Signet ▲
+	fallback: Sun's Gift
+	3×/1× Sun's Gift
+	
+
+	Runes  
+	Mountain Climber✥, Summit Seeker✥, Abyssal, Veteran, Bunny
+	 Pan  
+	Pharaoh's
+	enchant: Mystical, trinket: Nomad’s Compass ▲
+	 Shovel  
+	Pharaoh's
+	enchant: Mastered; fallbacks: Overdrive, Mythical
+	Key
+	X OreName 23
+	X = boost type (see below), 23 = minimum weight for maximum boost
+	Item1 | Item2
+	Choose one of the items listed
+	#×/#× Ring
+	First # is for 8 ring slots, second # is for 6 ring slots
+	L = Luck         C = Capacity         W = Size boost (weight)         D = Dig amount*        S = Dig speed
+$ = Sell boost        K = Walk speed        M = Modifier boost        A = Shake amount*        P = Shake speed
+* “amount” is sometimes called “strength”
+	Dragonmarster456 (@dusk_tds_), l1mt1m (@l1mt1m), elCoastal (@__coastal)
+________________
+Boosts
+Required: Solar Magnifier
+Recommended: Meteor Fragment, Luck Booster, Instability Potion, Candy Corn
+All buffs: (you can use potions/buffs not listed here, but these are the important ones.)
+   * Friend Luck
+   * Meteor Shower
+   * Modifier Surge
+   * Solar Magnifier
+   * Easter Sluice buff or Empowering upgrade on Starblossom or Pharaoh's sluices
+   * Basic Capacity potion
+   * Instability potion
+   * Cosmic potion
+   * Stardust Shake potion
+   * Frozen Luck potion
+   * Cryonic Brew potion
+   * Traveler's Mix potion
+   * Water of Life potion
+   * Witches Brew potion
+   * Ambrosia potion
+   * Candy Corn
+   * Gingerbread Cookies
+   * Luck Boosters
+   * 🍪XP Cookies
 Stage IV. Builds - Meteor Valley
 Highest location is Meteor Valley
 At this game stage, all equipment is assumed to be six-star and at least 95% quality. All or almost all should be Prismatic mutation (or Festive if appropriate).
@@ -3268,7 +3453,7 @@ Museum
 	
 
 	Legendary
-	D Depleted Shard 40
+	D Canopic Gold 80 | Depleted Shard 40
 	P Specterite 10
 	A Rose Gold 40
 	Epic
@@ -3422,7 +3607,7 @@ Museum
 	
 
 	Mythic
-	S Aetherium 20
+	S Aetherium 20 | Ushabti 40
 	A Mythril 60
 	
 
@@ -3510,5 +3695,127 @@ Contents:
             * Items Farming V. (v.1)
             * Summertime Hybrid V.
             * Hybrid III. (v.2) (assuming III.A/III.B are v.1)
+Event Builds (Temporary)
+
+
+Do you need a build to collect ores with event modifiers? Look no further!
+Currently in this category:
+            * Spooky Exotic/Mythic Farming
+Spooky Exotic/Mythic Farming
+Optimized Spooky modifier farming build; †limited equipment
+            * Best location is Infernal Heart; fallback (if Hallows’ Eve occurs while the Heart is closed) is Frozen Peak. Possibly needless to say, but ⚠ not suitable for Fungal Marsh.
+            * This build is not optimal for getting Ghostly.
+            * ✥This build is most useful with a combination of Meteor Core and Singularity Runes. This slows down your status timer enough that you only need 1 of each potion/consumable, and 8 XP cookies. Use as many boosts (totems/potions/relics) as possible. See full list on the next page.
+            * 🍪 XP Cookies are a vital part of this build. Use your Candy to buy more cookies. (Fallback: use the Candy Cane shovel† to trigger the effect.) 
+            * Target Modifier Boost is 3500 with 🍪XP Cookie (2500 without).
+            * ✻Use Mutated for the marked ore. If it takes more than two digs to fill your pan, change another ore or two to Mutated as well.
+            * All equipment should be as close as possible to Prismatic, 6-star, and 100%.
+Museum
+	Modifier: Cosmic CA; fallbacks: Perfect LCW, Voidtorn LC, Mutated LDM
+	Slot 1
+	Slot 2
+	Slot 3
+	Exotic
+	M Adamantine✻ 40
+	
+
+	
+
+	Mythic
+	LCDA Prismara 20
+	C Vortessence 20
+	
+
+	Legendary
+	M pick 2: Peppermint Prism 20 | Uranium | Radium 60
+	C Catseye 20 | Firefly Stone 60 | Luminum 40 | Nautilus Shell 50
+	Epic
+	C Ammonite Fossil 50 | Golden Pearl 20
+	A Mercury 80 
+	P Moonstone 50 | Opal 20 | Selenite 30
+	Rare
+	A Meteoric Iron 40
+	A Ruby 20
+	 P Silver Clamshell 20
+	Uncommon
+	C Coral 10
+	C Nickel 40 
+	C Topaz 20
+	Common
+	C Pyrite 60
+	C Seashell 20
+	P Pearl 20 | Silver 40
+	Equipment
+	Name
+	Notes
+	 Charm  
+	Dullahan's Curse†
+	fallback: Starlight Wings
+	 Neck  
+	Meteor Core✥
+	fallback: Waverider† or Guardian Pendant
+	 Rings  
+	1× Ring of Champions 
+	fallback: Ring of Thorns 
+	1× Dredge Master’s Ring 
+	fallback: Umbrite Ring 
+	1× Ring of the Stars 
+	fallback: Accretion Disk 
+	5×/3× Vortex Ring 
+	
+
+	Runes  
+	Singularity I✥, Singularity II✥, Critical I, Critical II, Summit Seeker
+	 Pan  
+	Pharaoh's
+	enchant: Irregular; trinket: Duplicator 
+	 Shovel  
+	Pharaoh's
+	enchant: Overdrive (Mastered if autopanning) 
+	Key
+	X OreName 23
+	X = boost type (see below), 23 = minimum weight for maximum boost
+	Ore1 | Ore2
+	Choose one of the ores listed
+	L = Luck         C = Capacity         W = Size boost (weight)         D = Dig amount*        S = Dig speed
+$ = Sell boost        K = Walk speed        M = Modifier boost        A = Shake amount*        P = Shake speed
+* “amount” is sometimes called “strength”
+	zexy_24 (@tedtheidot)
+✥Boosts
+Required: Luck, Strength, and Luminant totems; money and shard Potions; Infernal Idol/Snow Globe; Meteor Fragment; Solar Magnifier; 🍪XP Cookies 
+Recommended: Friendship totem, Concentrated Chaos, Luck Booster, Traveling Merchant Potions, Ghost Gummy, Candy Corn 
+
+
+            * 1 Luck Totem
+            * 1 Strength Totem
+            * 1 Luminant Totem
+            * 1 Friendship Totem
+            * Friend Luck: +50%
+            * 1 Meteor Shower
+            * 1 Modifier Surge
+            * 1 Infernal Idol (Volcanic Eruption) OR 1 Snow Globe (Blizzard)
+            * 2 Solar Magnifier
+            * 1 Basic Capacity Potion
+            * 1 Basic Strength Potion
+            * 1 Blitz Potion
+            * 1 Instability Potion
+            * 1 Quake Potion
+            * 1 Cosmic Potion
+            * 1 Stardust Shake Potion
+            * 1 Frozen Luck Potion
+            * 1 Frozen Speed Potion
+            * 1 Cryonic Brew Potion
+            * 1 Traveler's Mix Potion
+            * 1 Water of Life Potion
+            * 1 Volcanic Luck Potion
+            * 1 Volcanic Strength Potion
+            * 1 Witches Brew
+            * 1 Ambrosia Potion
+            * 1 Candy Corn
+            * 1 Ghost Gummy
+            * 1 Luck Booster
+            * 8 🍪XP Cookie
+
+
 Martika (@Martika14)
-last updated 2026.10.11
+last updated 2026.11.24
