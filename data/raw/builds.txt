@@ -2488,7 +2488,8 @@ This game stage introduces two important mechanics: the Magma Furnace Forge, whi
 
 
 🗎Learn about important statistics and terms
-The information in the linked document is also available on the discord by typing ?commands and then clicking the bottom link in the resulting server message.
+
+
 
 
 Builds in this stage:
@@ -2636,7 +2637,7 @@ Museum
 	8×/6× Eye of Fire
 	fallback: Ruby Ring
 	Runes  
-	Scorching, Sunblessed, Solitude/Speed I/Discovery
+	Volcanic, Sunblessed, Solitude/Speed I/Discovery
 	 Pan  
 	Fossilized
 	enchant: Titanic
